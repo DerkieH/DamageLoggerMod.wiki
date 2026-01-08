@@ -11,3 +11,6 @@
 ## Split message:
 <img width="683" height="103" alt="image" src="https://github.com/user-attachments/assets/0ac4d045-1059-43bb-be46-ae744646e0ab" />
 <img width="694" height="216" alt="image" src="https://github.com/user-attachments/assets/e912cf2d-fe61-4c8c-bc55-a665fac3395b" />
+
+## Death message
+<img width="662" height="308" alt="image" src="https://github.com/user-attachments/assets/6efd95c5-d57d-443f-a4e9-744cba55f7f0" />
